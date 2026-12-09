@@ -1,7 +1,13 @@
 experiences:
+- place: "Bosch Center for AI"
+  time: "Current"
+  title: "Research Scientist"
+  subtitle: 
+  category: "work"
+  direction: "right"
 
 - place: "LotusPetal AI"
-  time: "Current"
+  time: "2025 - 2026"
   title: "AI Researcher"
   subtitle: "Mentors: Aaditya Ramdas & Dan Reif"
   category: "work"

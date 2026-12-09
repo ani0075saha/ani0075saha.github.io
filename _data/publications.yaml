@@ -125,7 +125,12 @@ papers:
     preprint: y
 
   # PATENTS
-  - title: "System and Method with Masking for Certified Defenses Against Adversarial Patches."
+  - title: "System and Method with Multi-size Masking for Certified Defenses Against Adversarial Patches"
+    authors: "Chaithanya Kumar Mummadi, Wan-Yi Lin, Filipe Condessa, Aniruddha Saha, Shuhua Yu"
+    link: "https://patents.google.com/patent/US12547774B2/en"
+    patent: y
+    number: "US12547774B2" 
+  - title: "System and Method with Masking for Certified Defenses Against Adversarial Patches"
     authors: "Chaithanya Kumar Mummadi, Wan-Yi Lin, Filipe Condessa, <u>Aniruddha Saha</u>, Shuhua Yu"
     link: "https://patents.google.com/patent/US12400006B2/en"
     patent: y
